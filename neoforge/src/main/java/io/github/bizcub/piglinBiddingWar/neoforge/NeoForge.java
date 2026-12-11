@@ -1,4 +1,4 @@
-package io.github.bizcub.piglinBiddingWar.platform;
+package io.github.bizcub.piglinBiddingWar.neoforge;
 
 import io.github.bizcub.piglinBiddingWar.PiglinBiddingWar;
 import net.neoforged.fml.common.Mod;

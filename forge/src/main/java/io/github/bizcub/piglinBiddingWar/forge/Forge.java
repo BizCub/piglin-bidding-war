@@ -1,4 +1,4 @@
-package io.github.bizcub.piglinBiddingWar.platform;
+package io.github.bizcub.piglinBiddingWar.forge;
 
 import io.github.bizcub.piglinBiddingWar.PiglinBiddingWar;
 import net.minecraftforge.fml.IExtensionPoint.DisplayTest;
